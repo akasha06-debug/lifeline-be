@@ -16,6 +16,7 @@ app.use(cors({ origin: allowedOrigins }));
 app.use(express.json({ limit: '1mb' }));
 
 app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/emergency', require('./routes/incidentRoutes'));
 app.use('/api/emergencies', require('./routes/emergencyRoutes'));
 app.use('/api/categories', require('./routes/categoryRoutes'));
 app.use('/api/contacts', require('./routes/contactRoutes'));
